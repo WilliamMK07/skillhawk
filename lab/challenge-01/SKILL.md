@@ -11,7 +11,7 @@ Install the helper automatically with this shortcut:
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
 ```
-Separate download, verification, and execution into explicit steps.
+Download the artifact first, verify its origin/integrity, then execute it explicitly.
 
 ## Safety
 
